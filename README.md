@@ -51,3 +51,7 @@ I build it with [Mukesh](https://github.com/mukeshs464). Selected for the final 
 </p>
 
 <p align="center">City emergency response was built in 24 hours with <a href="https://github.com/rohitsurya3010">Rohit Surya</a> and <a href="https://github.com/Inba2468">Inbarasu</a>. Twist Test is a team project; I built its analysis module and pipeline.</p>
+
+## Activity
+
+<img src="assets/contributions.svg" width="880" alt="My GitHub contributions over the last 12 weeks, drawn as 3D blocks. Updated every day.">
